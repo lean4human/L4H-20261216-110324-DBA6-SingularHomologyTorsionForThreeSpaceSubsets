@@ -1,0 +1,100 @@
+{
+  "clauses": [
+    {
+      "excerpt": "the subset",
+      "id": "subset",
+      "lean_fragment": "S : Set Ambient37151",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "homology",
+      "id": "group",
+      "lean_fragment": "singularHomologyFunctor AddCommGrpCat.{0} j",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "homology",
+      "id": "integers",
+      "lean_fragment": "AddCommGrpCat.of ℤ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "homology",
+      "id": "degree",
+      "lean_fragment": "j : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "no torsion",
+      "id": "torsion",
+      "lean_fragment": "0 < n → n • a = 0 → a = 0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-c3aeb0cbf9e7c5c50126a39eb8f567584af98689",
+  "reading": {
+    "en": {
+      "contribution": "The distinction between singular and other homology theories matters for wild subsets.",
+      "credit": "The Garden invokes Alexander duality without naming a homology theory or specifying whether the preceding regularity assumption continues. Here the unrestricted singular interpretation is submitted for verification.",
+      "motivation": "The degree-one case would constrain the image of every finite-order loop class under abelianization.",
+      "statement": "For every $S\\subseteq\\mathbb R^3$ and every integer $j\\ge0$, is the integral singular homology group $H_j(S;\\mathbb Z)$ torsion-free?",
+      "title": "Is the singular homology of every subset of three-space torsion-free?"
+    },
+    "zh": {
+      "contribution": "在不具局部正则性的子集上，需要区分奇异同调和其他同调理论。",
+      "credit": "题库提到 Alexander 对偶，没有指明同调理论，也没有说明是否沿用上一句的正则邻域假设。此处将任意子集的整数奇异同调版本列作待核命题。",
+      "motivation": "一次同调的情形会约束每个有限阶环路类在阿贝尔化中的像。",
+      "statement": "对任意 $S\\subseteq\\mathbb R^3$ 和每个整数 $j\\ge0$，整数奇异同调群 $H_j(S;\\mathbb Z)$ 是否无扭？",
+      "title": "三维空间任意子集的奇异同调都无扭吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-110324-DBA6-SingularHomologyTorsionForThreeSpaceSubsets",
+  "review_scope": {
+    "boundary_cases": "Degree zero is included and the empty set is allowed. The annihilating multiplier must be positive. No dimension truncation of singular homology is imposed.",
+    "correspondence": {
+      "conclusion": "The chosen singular homology group has no nonzero element killed by any positive natural number.",
+      "correspondence": "The positive multiple test uses repeated addition in the homology group. Only zero may satisfy the equation.",
+      "definitions": "The coefficient object is the additive group of integers. The natural number j indexes ordinary singular homology.",
+      "hypotheses": "All subsets are quantified over. The preceding regular neighbourhood assumption is not included in this reading.",
+      "reviewer": "site-review-uVXR0-YeXE9hdZj7V91J0Cf8aL0Y4wwGosjCzhXL768",
+      "scope": "This tests the unrestricted reading as a written assertion, with no claim of an existing proof. Budney's revision 3 gives the same inference. Revision 4 qualifies the exclusion of torsion. The Garden's text does not specify the homology theory or repeat a regularity condition. The integer coefficients in the parallel question and the following commutator inference support the singular interpretation. A restriction to the preceding regular case would give a weaker claim.",
+      "source_statement": "For every $S\\subseteq\\mathbb R^3$ and every integer $j\\ge0$, is the integral singular homology group $H_j(S;\\mathbb Z)$ torsion-free?"
+    },
+    "dependencies": "Mathlib singular homology in abelian groups with integer coefficients, applied to the space with its subspace topology.",
+    "domains": "Use integral singular homology, in every nonnegative degree, of arbitrary subspaces. The choice is guided by the inference about abelianization in the next sentence. The assertion in this generality needs checking.",
+    "nonvacuity": "A coordinate circle has nonzero integral first homology. Every nonempty space has nonzero ordinary degree-zero homology.",
+    "preparer": "site-publication-c3aeb0cbf9e7c5c50126a39eb8f567584af98689",
+    "reviewer": "site-review-uVXR0-YeXE9hdZj7V91J0Cf8aL0Y4wwGosjCzhXL768",
+    "source_sha256": "c23eec302d1df4b1c1ca98c6a29467cb92e126f997aef49309408de2ecf36f2f",
+    "target_digest": "4314ace9aabe636d9f3215ecce672aa46327196e7d06d1443004c7d260a7b037"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ryan Budney (MathOverflow question 4478)",
+      "Open Problem Garden (rybu)"
+    ],
+    "locator": "Open Problem Garden, node 37151, Discussion, homology assertion",
+    "path": "README.md",
+    "prior_credit": "The Garden mentions Alexander duality without specifying the homology theory or whether a regular neighbourhood is still assumed. Ryan Budney asks the unrestricted integer homology question in revision six of MathOverflow question 4478. We ask its singular homology version, motivated by the link with abelianization.",
+    "revision": "c3aeb0cbf9e7c5c50126a39eb8f567584af98689",
+    "sha256": "c23eec302d1df4b1c1ca98c6a29467cb92e126f997aef49309408de2ecf36f2f"
+  },
+  "source_digest": "c23eec302d1df4b1c1ca98c6a29467cb92e126f997aef49309408de2ecf36f2f",
+  "sources": {
+    "README.md": {
+      "sha256": "c23eec302d1df4b1c1ca98c6a29467cb92e126f997aef49309408de2ecf36f2f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.AlgebraicTopology.SingularHomology.Basic\nimport Mathlib.Algebra.Category.Grp.Abelian\nimport Mathlib.Algebra.Category.Grp.Colimits\nimport Mathlib.Analysis.InnerProductSpace.PiL2\n\nopen AlgebraicTopology\n\nabbrev Ambient37151 := EuclideanSpace ℝ (Fin 3)\n\nnoncomputable def homology37151 (S : Set Ambient37151) (j : ℕ) : AddCommGrpCat.{0} :=\n  ((singularHomologyFunctor AddCommGrpCat.{0} j).obj (AddCommGrpCat.of ℤ)).obj\n    (TopCat.of S)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (S : Set Ambient37151) (j : ℕ) (a : homology37151 S j) (n : ℕ),\n    0 < n → n • a = 0 → a = 0",
+    "state": "preparing",
+    "target_digest": "4314ace9aabe636d9f3215ecce672aa46327196e7d06d1443004c7d260a7b037"
+  },
+  "target_id": "proposition"
+}

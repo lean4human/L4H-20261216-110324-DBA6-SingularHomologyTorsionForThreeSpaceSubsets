@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty subset has trivial homology.",
+      "clause": "subset",
+      "conclusion": "Every subset of three-space is covered.",
+      "definitions": "The subset carries the subspace topology.",
+      "dependencies": "Uses sets in a Euclidean space of Mathlib.",
+      "hypotheses": "No compactness or local regularity is assumed.",
+      "nonvacuity": "Wild compact subsets of three-space exist.",
+      "quantifiers": "Universal over all subsets of three-space.",
+      "scope_and_credit": "The page writes of the homology of the subset.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree zero is the free group on path components.",
+      "clause": "group",
+      "conclusion": "The group is the singular homology of the subset.",
+      "definitions": "The pinned Mathlib calls it the singular homology functor in that degree.",
+      "dependencies": "Uses the singular homology functor of the pinned Mathlib.",
+      "hypotheses": "The space is the subset as a topological space.",
+      "nonvacuity": "Singular homology is nonzero for many such subsets.",
+      "quantifiers": "The degree and the coefficients fix the functor.",
+      "scope_and_credit": "The page does not name a homology theory, and the row says so.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Rational coefficients would make the claim trivial.",
+      "clause": "integers",
+      "conclusion": "Torsion is asked for over the integers only.",
+      "definitions": "The integers as an object of additive commutative groups.",
+      "dependencies": "Uses the category of additive commutative groups.",
+      "hypotheses": "No other coefficient group is considered.",
+      "nonvacuity": "Integral torsion is the interesting case here.",
+      "quantifiers": "The coefficient object is fixed to the integers.",
+      "scope_and_credit": "The original question asks with integer coefficients.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree zero is torsion-free for every space, being free.",
+      "clause": "degree",
+      "conclusion": "Every nonnegative degree is covered by the claim.",
+      "definitions": "The degree is the index of the homology functor.",
+      "dependencies": "Uses the natural numbers as homology degrees.",
+      "hypotheses": "No degree is excluded from the statement.",
+      "nonvacuity": "Degrees two and higher carry the known subtleties.",
+      "quantifiers": "Universal over nonnegative degrees.",
+      "scope_and_credit": "The page says the homology, without a degree.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The exponent one gives the element directly.",
+      "clause": "torsion",
+      "conclusion": "The element of the homology group is zero.",
+      "definitions": "Torsion-freeness as a vanishing conclusion.",
+      "dependencies": "Uses the natural scalar action on an additive group.",
+      "hypotheses": "A positive multiple of the element is zero.",
+      "nonvacuity": "Torsion occurs in the Steenrod theory for a subset of three-space.",
+      "quantifiers": "Universal over elements and positive exponents.",
+      "scope_and_credit": "The page says the homology has no torsion.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d15d1e96efd8deaa38121b404042f6aaa032459befa22541ddf8ae94e2fa18e4",
+  "repository": "lean4human/L4H-20261216-110324-DBA6-SingularHomologyTorsionForThreeSpaceSubsets",
+  "reviewer_operation": "site-review-uVXR0-YeXE9hdZj7V91J0Cf8aL0Y4wwGosjCzhXL768",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The printed sentence asserts that the homology of the subset has no torsion by a duality argument. The target submits the unrestricted integral singular reading for verification, in every degree and for every subset, which is the reading the following sentence about the abelianization needs, and the row discloses that the duality argument does not establish it in this generality.",
+  "source_digest": "c23eec302d1df4b1c1ca98c6a29467cb92e126f997aef49309408de2ecf36f2f",
+  "target_id": "proposition"
+}
