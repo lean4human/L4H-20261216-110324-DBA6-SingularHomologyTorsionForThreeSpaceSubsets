@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "4314ace9aabe636d9f3215ecce672aa46327196e7d06d1443004c7d260a7b037",
-      "source": {
-        "revision": "c3aeb0cbf9e7c5c50126a39eb8f567584af98689",
-        "path": "README.md",
-        "sha256": "c23eec302d1df4b1c1ca98c6a29467cb92e126f997aef49309408de2ecf36f2f",
-        "authors": [
-          "Ryan Budney (MathOverflow question 4478)",
-          "Open Problem Garden (rybu)"
-        ],
-        "locator": "Open Problem Garden, node 37151, Discussion, homology assertion",
-        "prior_credit": "The Garden mentions Alexander duality without specifying the homology theory or whether a regular neighbourhood is still assumed. Ryan Budney asks the unrestricted integer homology question in revision six of MathOverflow question 4478. We ask its singular homology version, motivated by the link with abelianization."
-      },
       "reading": {
         "en": {
           "statement": "For every $S\\subseteq\\mathbb R^3$ and every integer $j\\ge0$, is the integral singular homology group $H_j(S;\\mathbb Z)$ torsion-free?",
@@ -36,7 +23,44 @@
           "title": "三维空间任意子集的奇异同调都无扭吗？",
           "value": "在不具局部正则性的子集上，需要区分奇异同调和其他同调理论。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Degree zero is included and the empty set is allowed. The annihilating multiplier must be positive. No dimension truncation of singular homology is imposed.",
+        "correspondence": {
+          "conclusion": "The chosen singular homology group has no nonzero element killed by any positive natural number.",
+          "correspondence": "The positive multiple test uses repeated addition in the homology group. Only zero may satisfy the equation.",
+          "definitions": "The coefficient object is the additive group of integers. The natural number j indexes ordinary singular homology.",
+          "hypotheses": "All subsets are quantified over. The preceding regular neighbourhood assumption is not included in this reading.",
+          "reviewer": "site-review-uVXR0-YeXE9hdZj7V91J0Cf8aL0Y4wwGosjCzhXL768",
+          "scope": "This tests the unrestricted reading as a written assertion, with no claim of an existing proof. Budney's revision 3 gives the same inference. Revision 4 qualifies the exclusion of torsion. The Garden's text does not specify the homology theory or repeat a regularity condition. The integer coefficients in the parallel question and the following commutator inference support the singular interpretation. A restriction to the preceding regular case would give a weaker claim.",
+          "source_statement": "For every $S\\subseteq\\mathbb R^3$ and every integer $j\\ge0$, is the integral singular homology group $H_j(S;\\mathbb Z)$ torsion-free?"
+        },
+        "dependencies": "Mathlib singular homology in abelian groups with integer coefficients, applied to the space with its subspace topology.",
+        "domains": "Use integral singular homology, in every nonnegative degree, of arbitrary subspaces. The choice is guided by the inference about abelianization in the next sentence. The assertion in this generality needs checking.",
+        "evidence": {
+          "audit_sha256": "4c19728d2cfd224ae71fbd96e6942864909a05c5f3ebc92691abfcd6a65027da",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d15d1e96efd8deaa38121b404042f6aaa032459befa22541ddf8ae94e2fa18e4"
+        },
+        "nonvacuity": "A coordinate circle has nonzero integral first homology. Every nonempty space has nonzero ordinary degree-zero homology.",
+        "preparer": "site-publication-c3aeb0cbf9e7c5c50126a39eb8f567584af98689",
+        "reviewer": "site-review-uVXR0-YeXE9hdZj7V91J0Cf8aL0Y4wwGosjCzhXL768",
+        "source_sha256": "c23eec302d1df4b1c1ca98c6a29467cb92e126f997aef49309408de2ecf36f2f",
+        "target_digest": "4314ace9aabe636d9f3215ecce672aa46327196e7d06d1443004c7d260a7b037"
+      },
+      "source": {
+        "authors": [
+          "Ryan Budney (MathOverflow question 4478)",
+          "Open Problem Garden (rybu)"
+        ],
+        "locator": "Open Problem Garden, node 37151, Discussion, homology assertion",
+        "path": "README.md",
+        "prior_credit": "The Garden mentions Alexander duality without specifying the homology theory or whether a regular neighbourhood is still assumed. Ryan Budney asks the unrestricted integer homology question in revision six of MathOverflow question 4478. We ask its singular homology version, motivated by the link with abelianization.",
+        "revision": "c3aeb0cbf9e7c5c50126a39eb8f567584af98689",
+        "sha256": "c23eec302d1df4b1c1ca98c6a29467cb92e126f997aef49309408de2ecf36f2f"
+      },
+      "state": "ready",
+      "target_digest": "4314ace9aabe636d9f3215ecce672aa46327196e7d06d1443004c7d260a7b037"
     }
   }
 }
