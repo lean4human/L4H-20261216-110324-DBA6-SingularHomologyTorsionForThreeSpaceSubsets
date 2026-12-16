@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-110324-DBA6-SingularHomologyTorsionForThreeSpaceSubsets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4314ace9aabe636d9f3215ecce672aa46327196e7d06d1443004c7d260a7b037",
+      "source": {
+        "revision": "c3aeb0cbf9e7c5c50126a39eb8f567584af98689",
+        "path": "README.md",
+        "sha256": "c23eec302d1df4b1c1ca98c6a29467cb92e126f997aef49309408de2ecf36f2f",
+        "authors": [
+          "Ryan Budney (MathOverflow question 4478)",
+          "Open Problem Garden (rybu)"
+        ],
+        "locator": "Open Problem Garden, node 37151, Discussion, homology assertion",
+        "prior_credit": "The Garden mentions Alexander duality without specifying the homology theory or whether a regular neighbourhood is still assumed. Ryan Budney asks the unrestricted integer homology question in revision six of MathOverflow question 4478. We ask its singular homology version, motivated by the link with abelianization."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $S\\subseteq\\mathbb R^3$ and every integer $j\\ge0$, is the integral singular homology group $H_j(S;\\mathbb Z)$ torsion-free?",
+          "title": "Is the singular homology of every subset of three-space torsion-free?",
+          "value": "The distinction between singular and other homology theories matters for wild subsets."
+        },
+        "zh": {
+          "statement": "对任意 $S\\subseteq\\mathbb R^3$ 和每个整数 $j\\ge0$，整数奇异同调群 $H_j(S;\\mathbb Z)$ 是否无扭？",
+          "title": "三维空间任意子集的奇异同调都无扭吗？",
+          "value": "在不具局部正则性的子集上，需要区分奇异同调和其他同调理论。"
+        }
+      }
+    }
+  }
 }
